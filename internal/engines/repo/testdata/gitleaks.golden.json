@@ -1,0 +1,23 @@
+[
+  {
+    "id": "repo.secrets.gitleaks.aws_access_key",
+    "source": "repo",
+    "category": "secrets",
+    "target": "config/keys.txt:12",
+    "severity": "high",
+    "confidence": "high",
+    "title": "Gitleaks: aws-access-key",
+    "description": "AWS key found",
+    "evidence": "match=redacted",
+    "remediation": "Remove the secret, rotate it, and purge it from git history.",
+    "tags": [
+      "engine:gitleaks",
+      "rule:aws-access-key"
+    ],
+    "fingerprint": "",
+    "timestamp": "2024-02-01T12:00:00Z",
+    "metadata": {
+      "commit": "abcd1234"
+    }
+  }
+]

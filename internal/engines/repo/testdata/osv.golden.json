@@ -1,0 +1,26 @@
+[
+  {
+    "id": "repo.deps.osv.osv_2020_1234",
+    "source": "repo",
+    "category": "deps",
+    "target": "lodash@4.17.19",
+    "severity": "crit",
+    "confidence": "med",
+    "title": "Vulnerable dependency: lodash",
+    "description": "Prototype pollution in lodash",
+    "evidence": "package=lodash, version=4.17.19, source=package-lock.json",
+    "remediation": "Upgrade to 4.17.21 or later.",
+    "tags": [
+      "engine:osv",
+      "ecosystem:npm",
+      "cve:CVE-2020-8203"
+    ],
+    "fingerprint": "",
+    "timestamp": "2024-02-01T12:00:00Z",
+    "metadata": {
+      "osv_id": "OSV-2020-1234",
+      "purl": "pkg:npm/lodash@4.17.19",
+      "source_path": "package-lock.json"
+    }
+  }
+]

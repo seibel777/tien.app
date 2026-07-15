@@ -1,0 +1,23 @@
+[
+  {
+    "id": "repo.sast.semgrep.javascript.lang.security.audit.xss.react_dangerously_set_inner_html",
+    "source": "repo",
+    "category": "sast",
+    "target": "src/App.tsx:45",
+    "severity": "high",
+    "confidence": "med",
+    "title": "React dangerouslySetInnerHTML can lead to XSS",
+    "description": "React dangerouslySetInnerHTML can lead to XSS",
+    "evidence": "<div dangerouslySetInnerHTML={html} />",
+    "remediation": "Review the finding and apply the recommended secure pattern.",
+    "tags": [
+      "engine:semgrep",
+      "cwe:CWE-79",
+      "owasp:A07:2017",
+      "category:security",
+      "rule:javascript.lang.security.audit.xss.react-dangerously-set-inner-html"
+    ],
+    "fingerprint": "",
+    "timestamp": "2024-02-01T12:00:00Z"
+  }
+]

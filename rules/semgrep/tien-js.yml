@@ -1,0 +1,44 @@
+rules:
+  - id: javascript.lang.security.audit.eval
+    message: "Use of eval can lead to code execution."
+    severity: ERROR
+    languages: [javascript, typescript]
+    patterns:
+      - pattern: eval(...)
+    metadata:
+      cwe: "CWE-95"
+      owasp: "A03:2021"
+      category: "security"
+      technology: "javascript"
+
+  - id: javascript.react.security.dangerously-set-inner-html
+    message: "dangerouslySetInnerHTML can lead to XSS."
+    severity: ERROR
+    languages: [javascriptreact, typescriptreact]
+    patterns:
+      - pattern: dangerouslySetInnerHTML={...}
+    metadata:
+      cwe: "CWE-79"
+      owasp: "A07:2017"
+      category: "security"
+      technology: "react"
+
+  - id: javascript.nextjs.security.public-env
+    message: "Avoid leaking secrets through NEXT_PUBLIC env vars."
+    severity: WARNING
+    languages: [javascript, typescript, javascriptreact, typescriptreact]
+    patterns:
+      - pattern: process.env.NEXT_PUBLIC_...
+    metadata:
+      category: "security"
+      technology: "nextjs"
+
+  - id: javascript.supabase.security.create-client
+    message: "Review Supabase client initialization for exposed keys."
+    severity: WARNING
+    languages: [javascript, typescript, javascriptreact, typescriptreact]
+    patterns:
+      - pattern: createClient(...)
+    metadata:
+      category: "security"
+      technology: "supabase"

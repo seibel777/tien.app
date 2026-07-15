@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tien Report</title>
+<style>
+:root {
+  --bg: #f4f1ea;
+  --ink: #1e1b16;
+  --accent: #b85c38;
+  --muted: #8b7d6b;
+  --card: #ffffff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  background: linear-gradient(120deg, #f4f1ea 0%, #f1e4d6 100%);
+  color: var(--ink);
+}
+main {
+  max-width: 980px;
+  margin: 32px auto;
+  padding: 0 24px 40px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 16px;
+}
+header h1 {
+  font-size: 28px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+header .meta {
+  color: var(--muted);
+  font-size: 12px;
+}
+section {
+  margin-top: 28px;
+  padding: 20px;
+  background: var(--card);
+  border: 1px solid #e0d7c7;
+  box-shadow: 6px 6px 0 rgba(0,0,0,0.08);
+}
+section h2 {
+  margin-top: 0;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.bar {
+  height: 10px;
+  background: var(--accent);
+}
+.sev-row {
+  display: grid;
+  grid-template-columns: 120px 1fr 60px;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0;
+}
+.sev-label {
+  font-weight: 600;
+}
+.totals {
+  font-size: 14px;
+  color: var(--muted);
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.table th, .table td {
+  border-bottom: 1px solid #eee;
+  padding: 8px 6px;
+  text-align: left;
+}
+.table th {
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--muted);
+}
+.timeline {
+  width: 100%;
+  overflow-x: auto;
+}
+.timeline svg {
+  width: 100%;
+  height: 140px;
+}
+.timeline-labels {
+  display: flex;
+  gap: 12px;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Tien Report</h1>
+    <div class="meta">generated 2024-02-01T12:00:00Z · total 6</div>
+  </header>
+
+  <section>
+    <h2>Severity Distribution</h2>
+    <div class="sev-row">
+      <div class="sev-label">crit</div>
+      <div class="bar" style="width: 16%;"></div>
+      <div class="totals">1</div>
+    </div>
+    <div class="sev-row">
+      <div class="sev-label">high</div>
+      <div class="bar" style="width: 33%;"></div>
+      <div class="totals">2</div>
+    </div>
+    <div class="sev-row">
+      <div class="sev-label">med</div>
+      <div class="bar" style="width: 16%;"></div>
+      <div class="totals">1</div>
+    </div>
+    <div class="sev-row">
+      <div class="sev-label">low</div>
+      <div class="bar" style="width: 33%;"></div>
+      <div class="totals">2</div>
+    </div>
+    <div class="sev-row">
+      <div class="sev-label">info</div>
+      <div class="bar" style="width: 0%;"></div>
+      <div class="totals">0</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Findings Over Time</h2>
+    <div class="timeline">
+      <svg viewBox="0 0 600 120" preserveAspectRatio="none">
+        <polyline fill="none" stroke="#b85c38" stroke-width="2" points="10,90 300,50 590,20"></polyline>
+      </svg>
+    </div>
+    <div class="timeline-labels">
+      <span>2024-01-30: 2</span>
+      <span>2024-01-31: 1</span>
+      <span>2024-02-01: 3</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Top Recurring Fingerprints</h2>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Fingerprint</th>
+          <th>Count</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td title="d5d7b4e52d8c97edb2c77c540a5e5e0c1ec5fd4d6c3a1f1c2b9c7a2c5e6a4d3b">d5d7b4e52d8c</td>
+          <td>2</td>
+        </tr>
+        <tr>
+          <td title="1b7f03f0f3db87c5b0f3f02fd3a3b7f4fcb0d2b6ad9a9e7f5f5b2a8a0f7c4c1d">1b7f03f0f3db</td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <td title="5a0c4e9d2f3b7c9a0b1e2d3c4b5a69788796a5b4c3d2e1f0a9b8c7d6e5f4a3b2">5a0c4e9d2f3b</td>
+          <td>1</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+</body>
+</html>

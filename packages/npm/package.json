@@ -1,0 +1,29 @@
+{
+  "name": "@seibel777/tien",
+  "version": "0.0.0",
+  "description": "Tien CLI (URL + repo security scanning)",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seibel777/tien.app.git",
+    "directory": "packages/npm"
+  },
+  "bugs": {
+    "url": "https://github.com/seibel777/tien.app/issues"
+  },
+  "homepage": "https://github.com/seibel777/tien.app",
+  "bin": {
+    "tien": "bin/tien.js"
+  },
+  "files": [
+    "bin",
+    "install.js",
+    "README.md"
+  ],
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

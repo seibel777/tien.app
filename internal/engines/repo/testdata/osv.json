@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "source": {
+        "path": "package-lock.json",
+        "type": "npm"
+      },
+      "packages": [
+        {
+          "name": "lodash",
+          "ecosystem": "npm",
+          "version": "4.17.19",
+          "purl": "pkg:npm/lodash@4.17.19",
+          "vulnerabilities": [
+            {
+              "id": "OSV-2020-1234",
+              "summary": "Prototype pollution in lodash",
+              "aliases": ["CVE-2020-8203"],
+              "severity": [
+                { "type": "CVSS_V3", "score": "9.8" }
+              ],
+              "affected": [
+                {
+                  "ranges": [
+                    {
+                      "type": "SEMVER",
+                      "events": [
+                        { "introduced": "0" },
+                        { "fixed": "4.17.21" }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "check_id": "javascript.lang.security.audit.xss.react-dangerously-set-inner-html",
+      "path": "src/App.tsx",
+      "start": { "line": 45, "col": 3 },
+      "end": { "line": 45, "col": 40 },
+      "extra": {
+        "message": "React dangerouslySetInnerHTML can lead to XSS",
+        "severity": "ERROR",
+        "lines": "<div dangerouslySetInnerHTML={html} />",
+        "metadata": {
+          "cwe": ["CWE-79"],
+          "owasp": "A07:2017",
+          "category": "security"
+        }
+      }
+    }
+  ]
+}
