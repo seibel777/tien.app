@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning.
 
-## [Unreleased]
+## [0.1.0] - 2026-07-15
 ### Added
 - Local `tien mcp` stdio server for MCP-compatible coding agents.
 - Typed tools for capabilities, repository scans, authorized URL scans, and artifact diffs.
@@ -31,11 +31,3 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 - Made grant expiry during URL execution abort with authorization failure; MCP returns a tool error rather than partial success.
 - Updated external-engine wrappers for current CLIs: `gitleaks dir` with a distinct findings exit code, `osv-scanner scan source`, and explicit `semgrep scan` using the official `semgrep/semgrep` image.
 - Rewrote repository and in-repository rule paths to the read-only `/repo` mount for Docker engine execution instead of passing inaccessible host paths into containers.
-
-## [0.1.0] - TBD
-### Added
-- Initial release of the Tien CLI.
-- URL scanning with passive checks (TLS, headers, cookies, CORS, security.txt, mixed content).
-- Repo scanning with gitleaks, semgrep, and osv-scanner.
-- Reports (text, markdown, SARIF, JSON) and HTML plot.
-- Cache, history, diff, policy mode, metrics, and plugin support.
